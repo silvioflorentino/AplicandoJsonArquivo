@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "nome": "Ana Silva",
+        "idade": 18,
+        "curso": "Desenvolvimento de Sistemas",
+        "nota": 8.5
+    },
+    {
+        "id": 2,
+        "nome": "Carlos Santos",
+        "idade": 19,
+        "curso": "Desenvolvimento de Sistemas",
+        "nota": 6.0
+    },
+    {
+        "id": 3,
+        "nome": "Mariana Oliveira",
+        "idade": 17,
+        "curso": "Informática",
+        "nota": 9.2
+    },
+    {
+        "id": 4,
+        "nome": "João Pereira",
+        "idade": 20,
+        "curso": "Informática",
+        "nota": 4.5
+    },
+    {
+        "id": 5,
+        "nome": "Lucas Almeida",
+        "idade": 18,
+        "curso": "Desenvolvimento de Sistemas",
+        "nota": 7.8
+    }
+]

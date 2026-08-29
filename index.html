@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alunos - JSON Externo</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Catálogo de Alunos</h1>
+        <p>Dados carregados de um arquivo JSON externo</p>
+    </header>
+
+    <main>
+
+        <section class="controles">
+
+            <input
+                type="text"
+                id="campoBusca"
+                placeholder="Pesquisar aluno..."
+            >
+
+            <button id="btnTodos">
+                Todos
+            </button>
+
+            <button id="btnAprovados">
+                Aprovados
+            </button>
+
+            <button id="btnReprovados">
+                Reprovados
+            </button>
+
+        </section>
+
+        <p id="status"></p>
+
+        <section
+            id="listaAlunos"
+            class="lista-alunos">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Interfaces Web II</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
